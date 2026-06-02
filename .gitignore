@@ -1,0 +1,14 @@
+.DS_Store
+*.swp
+qa/
+
+assets/*
+!assets/314066.mp4
+!assets/3D scene.mp4
+!assets/aigcdemo.mp4
+!assets/dream-elements-sprite.png
+!assets/eeg-center-video.mp4
+!assets/gallery.mp4
+!assets/neural-dream.mp4
+!assets/shenxian-logo-white.png
+!assets/sleep-stages.mp4
